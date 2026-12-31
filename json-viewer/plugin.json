@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "name": "JSON Viewer",
+    "author": "PanThat",
+    "version": 1,
+    "source": "https://json-viewer.local",
+    "regexp": "(https?://)?(json-viewer\\.local/.+|[^?#]+\\.json([?#].*)?)",
+    "description": "Dán JSON hoặc link trả về JSON vào ô tìm kiếm để kiểm tra lỗi, định dạng và đọc theo từng mục",
+    "locale": "vi_VN",
+    "language": "javascript",
+    "type": "novel",
+    "nsfw": false
+  },
+  "script": {
+    "home": "home.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "INDENT": { "title": "Số dấu cách thụt lề", "default": "2", "values": ["2", "4"], "mode": "select" }
+  }
+}
